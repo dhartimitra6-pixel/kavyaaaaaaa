@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe6ef">
+
+<title>Happy Birthday Kavya 🎀</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* BASIC STYLING */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff5f8;
+  color: #75485b;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100svh;
+  width: 100%;
+  padding: 35px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  max-width: 550px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.script {
+  font-family: 'Dancing Script', cursive;
+  color: #d85c91;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  color: #d85c91;
+  font-size: clamp(65px, 14vw, 105px);
+  margin: 15px 0;
+}
+
+h2 {
+  font-family: 'Dancing Script', cursive;
+  color: #d85c91;
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 2;
+}
+
+.tag {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #bd7895;
+}
+
+/* BUTTONS */
+
+button {
+  border: none;
+  outline: none;
+  padding: 15px 28px;
+  min-height: 50px;
+  min-width: 190px;
+  border-radius: 40px;
+  background: #e77ca4;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 25px;
+  box-shadow: 0 8px 25px #e77ca444;
+  transition: .3s;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+/* WELCOME */
+
+#home {
+  background: linear-gradient(
+    145deg,
+    #ffe0eb,
+    #fff5f8,
+    #ffd5e4
+  );
+}
+
+.bow {
+  font-size: 65px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* CELEBRATION */
+
+#celebration {
+  display: none;
+  background: linear-gradient(
+    135deg,
+    #fff0f5,
+    #ffe1ec
+  );
+}
+
+.cake {
+  font-size: 110px;
+  margin: 25px 0;
+  cursor: pointer;
+  animation: cakeFloat 2s infinite;
+}
+
+@keyframes cakeFloat {
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+/* LETTER */
+
+#letter {
+  background: #fff8fa;
+}
+
+.letter {
+  max-width: 620px;
+  margin: auto;
+  background: white;
+  padding: 30px 25px;
+  border-radius: 25px;
+  box-shadow: 0 12px 40px #d85c9120;
+  border: 1px solid #ffe0eb;
+}
+
+.message {
+  text-align: left;
+  white-space: pre-line;
+  min-height: 220px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* PHOTO GALLERY */
+
+#gallery {
+  background: linear-gradient(
+    135deg,
+    #ffeaf1,
+    #fff8fa
+  );
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.photo {
+  height: 190px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffdce9;
+  border: 5px solid white;
+  box-shadow: 0 5px 20px #d85c9122;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* FINAL SCREEN */
+
+#ending {
+  background: linear-gradient(
+    135deg,
+    #ffd9e7,
+    #fff0f5
+  );
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  z-index: 20;
+  pointer-events: none;
+  animation: rise 5s linear forwards;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* FOOTER */
+
+footer {
+  background: #fff0f5;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* PHONE RESPONSIVENESS */
+
+@media(max-width:480px) {
+
+  section {
+    padding: 25px 18px;
+  }
+
+  h2 {
+    font-size: 45px;
+  }
+
+  .photo {
+    height: 155px;
+  }
+
+  .letter {
+    padding: 22px 18px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+
+<section id="home">
+
+  <div class="container">
+
+    <div class="bow">🎀</div>
+
+    <div class="tag">
+      A special little surprise
+    </div>
+
+    <h1>Hey Kavya!</h1>
+
+    <p>
+      Someone has a little birthday surprise
+      waiting for you! 🌷
+      <br>
+      Ready to open it?
+    </p>
+
+    <button onclick="start()">
+      Open Your Surprise 💗
+    </button>
+
+    <p style="margin-top:35px;font-size:12px">
+      Made with lots of happiness ♡
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- BIRTHDAY CELEBRATION -->
+
+<section id="celebration">
+
+  <div class="container">
+
+    <div class="tag">
+      Today is all about you
+    </div>
+
+    <h2>Happy Birthday!</h2>
+
+    <div class="cake" onclick="blow()">
+      🎂
+    </div>
+
+    <h2>Kavya 🌸</h2>
+
+    <p>
+      A new year of beautiful memories,
+      exciting adventures and countless smiles!
+    </p>
+
+    <button onclick="readLetter()">
+      A Little Birthday Letter 💌
+    </button>
+
+    <p id="cakeText" style="margin-top:15px;font-size:12px">
+      Tap the cake for a little surprise!
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- BIRTHDAY LETTER -->
+
+<section id="letter">
+
+  <div class="container">
+
+    <div class="letter">
+
+      <div style="font-size:40px">
+        💌
+      </div>
+
+      <h2>Dear Kavya,</h2>
+
+      <div class="message" id="typed"></div>
+
+      <p style="text-align:right;margin-top:20px">
+        Best wishes ♡
+      </p>
+
+    </div>
+
+    <button onclick="showGallery()">
+      See Your Pictures 📸
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section id="gallery">
+
+  <div class="container">
+
+    <div class="tag">
+      A little collection of smiles
+    </div>
+
+    <h2>Beautiful Moments 🌷</h2>
+
+    <p>
+      A few pictures to make this birthday
+      a little more special. 💗
+    </p>
+
+    <div class="photos">
+
+      <div class="photo">
+        <img src="Screenshot 2026-12-19 202957.png" alt="Kavya picture 1">
+      </div>
+
+      <div class="photo">
+        <img src="Screenshot 2026-12-19 203017.png" alt="Kavya picture 2">
+      </div>
+
+      <div class="photo">
+        <img src="Screenshot 2026-12-19 204902.png" alt="Kavya picture 3">
+      </div>
+
+      <div class="photo">
+        <img src="Screenshot 2026-12-19 203136.png" alt="Kavya picture 4">
+      </div>
+
+    </div>
+
+    <p style="margin-top:20px;font-size:12px">
+      A little gallery made for your special day ♡
+    </p>
+
+    <button onclick="showEnding()">
+      One Last Surprise ✨
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- FINAL SURPRISE -->
+
+<section id="ending">
+
+  <div class="container">
+
+    <div style="font-size:70px">
+      🎀💗
+    </div>
+
+    <h2>Keep Smiling, Kavya!</h2>
+
+    <p>
+      May your days be filled with happiness,
+      <br>
+      your dreams come true,
+      <br>
+      and your year be full of wonderful surprises.
+    </p>
+
+    <h1 style="font-size:65px;margin-top:25px">
+      Happy Birthday!
+    </h1>
+
+    <button onclick="hearts()">
+      Celebrate Again 🎉
+    </button>
+
+    <p style="margin-top:35px">
+      Have an amazing year ahead! ♡
+    </p>
+
+  </div>
+
+</section>
+
+
+<footer>
+  A little birthday website made for Kavya 🌸
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* BIRTHDAY MESSAGE */
+
+const message = `Wishing you the happiest birthday, Kavya! 💗
+
+I hope this year brings you lots of happiness,
+beautiful memories and exciting adventures.
+
+May you always have reasons to smile,
+wonderful opportunities and dreams
+that keep getting bigger.
+
+Keep shining and enjoy every little
+moment of life.
+
+Have the most amazing birthday ever!
+
+Once again, Happy Birthday! 🎂🌷`;
+
+
+/* SCROLL FUNCTION */
+
+function scrollToSection(id) {
+
+  document.getElementById(id).scrollIntoView({
+    behavior: 'smooth'
+  });
+
+}
+
+
+/* OPEN SURPRISE */
+
+function start() {
+
+  document.getElementById('celebration').style.display = 'flex';
+
+  scrollToSection('celebration');
+
+  hearts();
+
+}
+
+
+/* CAKE INTERACTION */
+
+function blow() {
+
+  document.getElementById('cakeText').textContent =
+    'Make a wish, Kavya! ✨💗';
+
+  hearts();
+
+}
+
+
+/* LETTER ANIMATION */
+
+let letterStarted = false;
+
+function readLetter() {
+
+  scrollToSection('letter');
+
+  if(letterStarted) return;
+
+  letterStarted = true;
+
+  let i = 0;
+
+  function type() {
+
+    if(i < message.length) {
+
+      document.getElementById('typed').textContent +=
+        message[i];
+
+      i++;
+
+      setTimeout(type, 30);
+
+    }
+
+  }
+
+  type();
+
+}
+
+
+/* GALLERY */
+
+function showGallery() {
+
+  scrollToSection('gallery');
+
+}
+
+
+/* FINAL SURPRISE */
+
+function showEnding() {
+
+  scrollToSection('ending');
+
+  hearts();
+
+}
+
+
+/* FLOATING HEART ANIMATION */
+
+function hearts() {
+
+  const symbols = [
+    '💗',
+    '💕',
+    '🌸',
+    '✨',
+    '🌷',
+    '🦋'
+  ];
+
+  for(let i = 0; i < 35; i++) {
+
+    const el = document.createElement('div');
+
+    el.className = 'heart';
+
+    el.textContent = symbols[
+      Math.floor(Math.random() * symbols.length)
+    ];
+
+    el.style.left = Math.random() * 100 + 'vw';
+
+    el.style.fontSize =
+      (15 + Math.random() * 25) + 'px';
+
+    el.style.animationDuration =
+      (3 + Math.random() * 4) + 's';
+
+    document.body.appendChild(el);
+
+    setTimeout(() => {
+      el.remove();
+    }, 7000);
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
